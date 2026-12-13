@@ -1,0 +1,32 @@
+/**
+ * Definition for binary tree
+ * class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode(int x) {
+ *      val = x;
+ *      left=null;
+ *      right=null;
+ *     }
+ * }
+ */
+public class Solution {
+    public int hasPathSum(TreeNode A, int B) {
+        return hasPathSum1(A, B) ? 1 : 0;
+    }
+    public boolean hasPathSum1(TreeNode A, int B) {
+        if(A==null){
+            return false;
+        }
+        if(A.left == null && A.right == null) {
+            if(A.val == B){
+                return true;
+            } else {
+                return false;
+            }
+        }
+
+        return (hasPathSum1(A.left, B-A.val) || hasPathSum1(A.right, B-A.val));
+    }
+}

@@ -26,3 +26,9 @@
 	<li><code>-10<sup>4</sup> &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>
 	<li><code>nums</code> is sorted in a <strong>strictly increasing</strong> order.</li>
 </ul>
+
+<h3>Also solved on</h3>
+
+| Platform | Solution | Details |
+|---|---|---|
+| Scaler | [convert-sorted-array-to-binary-search-tree.scaler.java](convert-sorted-array-to-binary-search-tree.scaler.java) | "Sorted Array To Balanced BST" · Java7 (open-jdk-1.7.0) |

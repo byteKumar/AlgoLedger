@@ -35,3 +35,9 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> If you have figured out the <code>O(n)</code> solution, try coding another solution using the <strong>divide and conquer</strong> approach, which is more subtle.</p>
+
+<h3>Also solved on</h3>
+
+| Platform | Solution | Details |
+|---|---|---|
+| Scaler | [maximum-subarray.scaler.java](maximum-subarray.scaler.java) | "Max Sum Contiguous Subarray" · Java 8 (array support) |

@@ -27,3 +27,9 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> What if the inputs contain Unicode characters? How would you adapt your solution to such a case?</p>
+
+<h3>Also solved on</h3>
+
+| Platform | Solution | Details |
+|---|---|---|
+| Scaler | [valid-anagram.scaler.java](valid-anagram.scaler.java) | "Check anagrams" · Java 8 (oracle-jdk-1.8) |

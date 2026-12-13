@@ -51,3 +51,9 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> Recursive solution is trivial, could you do it iteratively?
+
+<h3>Also solved on</h3>
+
+| Platform | Solution | Details |
+|---|---|---|
+| Scaler | code not added yet | "Inorder Traversal" |

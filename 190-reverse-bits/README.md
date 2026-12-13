@@ -72,3 +72,9 @@
 
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> If this function is called many times, how would you optimize it?</p>
+
+<h3>Also solved on</h3>
+
+| Platform | Solution | Details |
+|---|---|---|
+| Scaler | code not added yet | "Reverse Bits" |
